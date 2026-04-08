@@ -1,0 +1,9 @@
+vKE 
+	1  ulaz: [1, 1500] izlaz: 195 predstavnik: 750 
+	2  ulaz: [1501, 5000] izlaz: 295  predstavnik:  2750 
+	3  ulaz: [5001, n], n >= 5001, n je prirodan broj izlaz: 0 predstavnik: 8888
+
+nKE
+	1  ulaz: [-8, 0] izlaz: greska! predstavnik: -4
+	2  ulaz: string izlaz: greska! predstavnik: "dvhiobhinht90vgn8"
+	3  ulaz: karakter izlaz: greska! predstavnik: '!'
